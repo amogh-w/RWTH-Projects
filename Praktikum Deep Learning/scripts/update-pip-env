@@ -1,0 +1,15 @@
+#!/bin/sh
+#
+# Updates the `requirements.txt` file with the latest versions of all the packages that our code is using. This is done
+# by first generating a `requirements.in` file with the latest versions of all the packages that our code directly
+# imports, and then compiling that file into a `requirements.txt` file. This ensures that dependencies are pinned to
+# specific versions, which is important for reproducibility.
+#
+# @depends-on: pipreqs, pip-compile
+
+rm requirements.in
+
+# We need to collect imports for both of the packages in our repository.
+find crafter -type d -exec sh -c 'pipreqs --print "$1" >> requirements.in' _ {} \;
+find islandrl -type d -exec sh -c 'pipreqs --print "$1" >> requirements.in' _ {} \;
+pip-compile

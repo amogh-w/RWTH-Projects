@@ -1,0 +1,15 @@
+#!/bin/sh
+#
+# Creates the development environment.
+
+if [ -d "$HOME/.nix-portable" ]; then
+    echo "Nix portable already installed. Exiting."
+    exit 0
+fi
+
+# Install Nix portable.
+echo "Installing nix-portable..."
+echo "  This will take some time..."
+curl -L https://github.com/DavHau/nix-portable/releases/latest/download/nix-portable-"$(uname -m)" > ./nix-portable
+chmod +x ./nix-portable
+echo "  Done"

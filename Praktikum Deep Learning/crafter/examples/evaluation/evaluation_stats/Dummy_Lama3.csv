@@ -1,0 +1,11 @@
+Model-Type,Episode,Steps Survived,Reward,Death by low food,Death by low water,Death by low energy
+Random,1,439,0.0,True,False,True
+Random,2,643,1.2,False,True,False
+Random,3,403,-1.1,True,True,False
+Random,4,100,1.0,True,False,True
+Random,5,400,4.1,False,False,True
+Random,6,402,-1.1,True,True,True
+Random,7,428,5.1,True,True,True
+Random,8,399,0.3,False,True,False
+Random,9,800,-1.1,True,True,False
+Random,10,432,-0.1,True,True,False

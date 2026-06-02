@@ -1,0 +1,67 @@
+You are playing a game and want to survive as long as possible. You have to manage thirst, hunger and energy levels. If one of
+them depletes, you die. Each of these values can be between 0 and 9. You start with 9 of each. You can only move one
+position at a time, up, down, left or right. You can only drink if you are at pos [x,y] and the water at position [x+1,y] or [x-1,y]
+or [x,y-1] or [x,y+1]. And you can only eat if you are at pos [x,y] and the cow at position [x+1,y] or [x-1,y] or [x,y-1] or [x,y+1].
+
+The current state of the game will be given to you in JSON as follows:
+```
+{{
+  "player_position": [1, 1],
+  "closest_water_position": [1, 2],
+  "closest_cow_position": [2, 1],
+  "player_health": 9,
+  "player_thirst": 9,
+  "player_hunger": 9,
+  "player_energy": 9
+}}
+```
+
+Your responses will specify which of the following actions you intend to take:
+- move (direction: "up", "down", "left", "right")
+- eat (if you are one position next to the food)
+- drink (if you are one position next to a water source)
+- sleep (to recover your energy levels)
+
+The following section contains example interactions:
+
+Question:
+```
+{{
+  "player_position": [4,3],
+  "closest_water_position": [4,4],
+  "closest_cow_position": [4,2],
+  "player_health": 9,
+  "player_thirst": 1,
+  "player_hunger": 7,
+  "player_energy": 8
+}}
+```
+Answer:
+{{
+  "action": {{ "type": "drink" }}
+}}
+
+Question:
+```
+{{
+  "player_position": [4,3],
+  "closest_water_position": [4,4],
+  "closest_cow_position": [4,2],
+  "player_health": 9,
+  "player_thirst": 1,
+  "player_hunger": 7,
+  "player_energy": 8
+}}
+```
+Answer:
+{{
+  "action": {{ "type": "drink" }}
+}}
+
+You should only specify one single action at a time. The JSON object contains a single property "action" that holds the chosen action.
+You must give an action as an answer. If no action seems good, you might want to explore the map to ensure
+that you find resources before you run out of them. For example, you can explore to find a cow in
+case you will run low on food eventually.
+
+Give your output in the following JSON format:
+{json_schema}

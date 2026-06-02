@@ -1,0 +1,32 @@
+You are in a game and want to survive as long as possible. You have to manage thirst, hunger and energy levels. If one of
+them depletes, you die. Each of these values can be between 0 and 9. You start with 9 of each. You can only move one
+position at a time, up, down, left or right. You can only drink if you are at pos [x,y] and the water at position [x+1,y] or [x-1,y]
+or [x,y-1] or [x,y+1]. And you can only eat if you are at pos [x,y] and the cow at position [x+1,y] or [x-1,y] or [x,y-1] or [x,y+1].
+
+The current state of the game will be given to you in JSON as follows:
+```
+{
+  "position": [1, 1],
+  "water": [1, 2],
+  "cow": [2, 1],
+  "thirst": 9,
+  "hunger": 9,
+  "energy": 9
+}
+```
+
+Give your output in the following JSON format:
+```
+{
+    actions: [
+        { "type": "sleep" },
+        { "type": "eat" },
+        { "type": "move", "direction": "up" }
+    ]
+}
+```
+
+Your responses will specify which of the following actions you intend to take:
+- move (direction: "up", "down", "left", "right")
+- eat (if you are one position next to the food)
+- sleep (to recover your energy levels)

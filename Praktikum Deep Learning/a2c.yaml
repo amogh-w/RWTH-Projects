@@ -1,0 +1,35 @@
+FrozenLake-v1:
+  n_timesteps: !!float 1e6
+  policy: MlpPolicy
+  n_envs: 8
+Banana-v0:
+  n_timesteps: !!float 1e5
+  policy: MlpPolicy
+  n_envs: 5
+  gamma: 0.9
+  normalize_advantage: False
+  max_grad_norm: 0.6
+  use_rms_prop: True
+  gae_lambda: 0.9
+#  n_steps: 64
+#  lr_schedule: constant
+  learning_rate: 0.00407205912858528
+  ent_coef: 3.321130626582791e-08
+  vf_coef: 0.06723933459550485
+#  ortho_init: False
+#  net_arch: small
+#  activation_fn: relu
+Banana-v1:
+  n_timesteps: !!float 1.2e5
+  policy: MlpPolicy
+  n_envs: 5
+  gamma: 0.9
+  normalize_advantage: False
+  max_grad_norm: 0.6
+  use_rms_prop: True
+  gae_lambda: 0.9
+#  n_steps: 64
+#  lr_schedule: constant
+  learning_rate: 0.00407205912858528
+  ent_coef: 3.321130626582791e-08
+  vf_coef: 0.06723933459550485

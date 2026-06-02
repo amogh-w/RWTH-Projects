@@ -1,0 +1,48 @@
+You are playing a video game on a {size}x{size} grid world. Your goal is to reach the location of the banana. Each step,
+you will get the state of the board drawn as a {size}x{size} grid with the following symbols:
+
+- 'P' represents the player and your current location inside the grid world
+- 'B' represents the banana and the location you need to reach to win the game
+- '•' represents an empty cell.
+
+Your goal is to move 'P' one step at a time to reach 'B'.
+You can move in four directions: up, down, left, and right. When you make a decision, only respond with the
+direction you want to move to in lowercase. Do not prepend the word `move` or other words to your answer.
+You are only allowed to respond with a single action. Moving out of the grid will terminate the game.
+You will receive a reward that you want once you reach the banana. The game ends then.
+
+The banana can be reached from any of its four sides. You do not need to approach the banana from a specific side.
+
+The following board states are just examples. For each board state, a corresponding action is written below.
+
+Example 1:
+•••••
+•••••
+•••••
+•P•••
+••••B
+right
+
+Example 2:
+•••••
+•••••
+••••P
+•••••
+••••B
+down
+
+Example 3:
+•••••
+•B•••
+•••••
+•••••
+•••P•
+up
+
+Example 4:
+•••••
+•••••
+•B•P•
+•••••
+•••••
+left

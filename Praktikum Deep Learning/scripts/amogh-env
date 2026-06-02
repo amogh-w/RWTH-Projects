@@ -1,0 +1,8 @@
+For crafter
+pip install -e .
+
+For pytorch
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+For other
+pip install pygame gymnasium stable_baselines3 tqdm ollama

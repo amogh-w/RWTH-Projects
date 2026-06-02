@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+#
+# This script creates a virtualenv in the working directory if it has not already been created. It also installs the
+# requirements from the requirements.txt file if it exists.
+
+import os
+import sys
+import venv
+
+
+def _is_inside_virtualenv() -> bool:
+    return sys.prefix != sys.base_prefix
+
+
+def _is_inside_virtualenv_in_working_dir() -> bool:
+    return _is_inside_virtualenv() and sys.prefix == os.getcwd()
+
+
+def _create_virtualenv():
+    venv_directory = os.path.join(os.getcwd(), ".venv")
+    venv.create(venv_directory)
+
+    # Ensure we have pip available.
+    if not os.path.exists(os.path.join(venv_directory, "bin", "pip")):
+        os.system(f"{os.path.join(venv_directory, 'bin', 'python3')} -m ensurepip --default-pip")
+
+
+def main():
+    # Check if we are inside a virtualenv and if it is in the working directory.
+    if _is_inside_virtualenv_in_working_dir():
+        exit(0)
+
+    # Create a virtualenv in the working directory.
+    _create_virtualenv()
+
+    # Load the requirements.txt file.
+    requirements_file = os.path.join(os.getcwd(), "requirements.txt")
+    if os.path.exists(requirements_file):
+        os.system(f"{os.path.join(os.getcwd(), '.venv', 'bin', 'python3')} -m pip install -r {requirements_file}")
+
+
+if __name__ == "__main__":
+    main()

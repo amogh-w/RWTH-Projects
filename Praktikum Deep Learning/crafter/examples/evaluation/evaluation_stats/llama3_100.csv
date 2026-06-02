@@ -1,0 +1,6 @@
+Model-Type,Episode,Steps Survived,Reward,Death by low food,Death by low water,Death by low energy
+llama3,1,817,2.1,True,False,True
+llama3,2,629,2.1,True,False,False
+llama3,3,468,2.1,True,False,True
+llama3,4,440,1.1,True,False,True
+llama3,5,408,1.1,True,False,True

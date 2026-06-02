@@ -1,0 +1,8 @@
+#!/bin/sh
+#
+# Runs the given experiment file. This script is needed to correctly tell Python that we have two Python packages inside
+# our repository: `crafter` and `islandrl`. If we do not set the `PYTHONPATH` variable, Python will not be able to find
+# these packages and the code that imports them will raise a `ModuleNotFound` error.
+
+# Sets the variable to the current working directory.
+env PYTHONPATH="$(pwd)/crafter:$(pwd)" python "$@"

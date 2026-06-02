@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+
+from importlib import import_module
+
+packages = [
+    "langchain",
+    "langchain_community",
+    "gymnasium",
+    "moviepy",
+    "numpy",
+    "torch",
+]
+longest_package_name = max(len(package) for package in packages)
+
+for package in packages:
+    try:
+        module = import_module(package)
+        # Align print with the longest package name
+        print(f"{package:<{longest_package_name}}: {module.__version__}")
+    except ImportError:
+        print(f"{package} is not installed.")

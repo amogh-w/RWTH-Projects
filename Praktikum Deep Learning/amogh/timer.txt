@@ -1,0 +1,44 @@
+Time Start for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 20240817175941
+Time End for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 20240817180245
+Time taken in Seconds for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 184
+==========
+Time Start for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 20240817180310
+Time End for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 20240817180803
+Time taken in Seconds for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 293
+==========
+Time Start for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 20240817180814
+Time End for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 20240817181036
+Time taken in Seconds for Namespace(model='ppo1', env_name='CartPole-v0', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo1') 142
+==========
+Time Start for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 20240817182010
+Time End for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 20240817182658
+Time taken in Seconds for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 408
+==========
+Time Start for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 20240817182851
+Time End for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 20240817183604
+Time taken in Seconds for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 433
+==========
+Time Start for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 20240817183623
+Time End for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 20240817184310
+Time taken in Seconds for Namespace(model='ppo2', env_name='Pendulum-v1', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\ppo2') 407
+==========
+Time Start for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 20240817190608
+Time End for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 20240817190838
+Time taken in Seconds for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 150
+==========
+Time Start for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 20240817190849
+Time End for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 20240817191233
+Time taken in Seconds for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=0.0003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 224
+==========
+Time Start for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 20240817191249
+Time End for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 20240817191417
+Time taken in Seconds for Namespace(model='dqn1', env_name='CartPole-v0', rounds=300, learning_rate=3e-05, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\dqn1') 88
+==========
+Time Start for Namespace(model='pposb', env_name='Crafter-Original', rounds=10, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\pposb') 20240817192231
+Time End for Namespace(model='pposb', env_name='Crafter-Original', rounds=10, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\pposb') 20240817192403
+Time taken in Seconds for Namespace(model='pposb', env_name='Crafter-Original', rounds=10, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\pposb') 92
+==========
+Time Start for Namespace(model='pposb', env_name='Crafter-Original', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\pposb') 20240817192433
+Time End for Namespace(model='pposb', env_name='Crafter-Original', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\pposb') 20240817192601
+Time taken in Seconds for Namespace(model='pposb', env_name='Crafter-Original', rounds=300, learning_rate=0.003, mode='train', model_path='C:\\Projects\\ai-survival-island\\amogh\\models\\pposb') 88
+==========

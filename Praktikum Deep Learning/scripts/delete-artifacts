@@ -1,0 +1,5 @@
+#!/bin/sh
+#
+# Deletes all generated artifact directories.
+
+rm -rf runs videos

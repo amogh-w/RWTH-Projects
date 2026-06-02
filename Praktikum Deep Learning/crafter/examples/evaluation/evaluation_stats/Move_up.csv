@@ -1,0 +1,6 @@
+Model-Type,Episode,Steps Survived,Reward,Death by low food,Death by low water,Death by low energy
+Move_up,1,338,-0.9,True,True,True
+Move_up,2,338,-0.9,True,True,True
+Move_up,3,338,-0.9,True,True,True
+Move_up,4,338,-0.9,True,True,True
+Move_up,5,338,-0.9,True,True,True
